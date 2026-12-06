@@ -1,0 +1,18 @@
+{
+  "_comment": "PKHeX.Core pin for building and testing the checker (the app keeps its own copy of this pin for the install-time download). Installers refuse a download whose SHA-256 differs.",
+  "schema": 1,
+  "packages": [
+    {
+      "id": "pkhex-core",
+      "package": "PKHeX.Core",
+      "source": "nuget",
+      "version": "26.12.2",
+      "file": "pkhex.core.<version>.nupkg",
+      "url": "https://api.nuget.org/v3-flatcontainer/pkhex.core/<version>/pkhex.core.<version>.nupkg",
+      "sha256": "af119952d80dfd333d446fc9755bbe8bcd9fe579b75a73df21d928a0cb5561de",
+      "license": "GPL-3.0",
+      "license_url": "https://github.com/kwsch/PKHeX/blob/master/LICENSE",
+      "target_framework": "net10.0"
+    }
+  ]
+}
